@@ -1,1 +1,207 @@
-{"action_index":18,"action_zone":"極度の恐怖","anchor":"日本市場引け後・米国市場寄り付き前","breakdown_pct":{"actual_buy":4,"bearish":17,"bullish":22,"cautious":5,"neutral":56},"change":{"action_index":-2,"index":3},"comment":"言葉は中立から強欲へ一歩進んだ。でも行動ベースは極度の恐怖が続いて、実際に買いに動く人は限られている","history":[{"action_index":18,"breakdown_pct":{"actual_buy":4,"bearish":17,"bullish":22,"cautious":5,"neutral":56},"index":56,"label":"2026-12-12 夕方"},{"action_index":20,"breakdown_pct":{"actual_buy":4,"bearish":16,"bullish":18,"cautious":5,"neutral":61},"index":53,"label":"2026-12-12 朝"},{"action_index":14,"breakdown_pct":{"actual_buy":3,"bearish":19,"bullish":15,"cautious":5,"neutral":61},"index":44,"label":"2026-12-11 夕方"},{"action_index":16,"breakdown_pct":{"actual_buy":3,"bearish":18,"bullish":15,"cautious":5,"neutral":62},"index":46,"label":"2026-12-11 朝"},{"action_index":18,"breakdown_pct":{"actual_buy":4,"bearish":16,"bullish":18,"cautious":6,"neutral":60},"index":53,"label":"2026-12-10 夕方"},{"action_index":20,"breakdown_pct":{"actual_buy":3,"bearish":14,"bullish":18,"cautious":5,"neutral":63},"index":57,"label":"2026-12-10 朝"},{"action_index":21,"breakdown_pct":{"actual_buy":4,"bearish":16,"bullish":17,"cautious":7,"neutral":60},"index":51,"label":"2026-12-09 夕方"},{"action_index":19,"breakdown_pct":{"actual_buy":4,"bearish":15,"bullish":17,"cautious":5,"neutral":63},"index":53,"label":"2026-12-09 朝"},{"action_index":19,"breakdown_pct":{"actual_buy":4,"bearish":17,"bullish":18,"cautious":6,"neutral":59},"index":52,"label":"2026-12-08 夕方"},{"action_index":18,"breakdown_pct":{"actual_buy":4,"bearish":18,"bullish":17,"cautious":5,"neutral":60},"index":47,"label":"2026-12-08 朝"}],"index":56,"index_zone":"強欲","prediction_markets":{"groups":[{"rows":[{"name":"利上げ25bp","pct":74.5},{"name":"据え置き","pct":23.5},{"name":"利下げ25bp","pct":0.75}],"source":"Polymarket","title":"2027年1月のFOMC"},{"rows":[{"name":"利上げ25bp","pct":99.7},{"name":"据え置き","pct":0.15}],"source":"Polymarket","title":"日銀12月決定"},{"rows":[{"name":"米国のリセッション入り（2026年末まで）","pct":1.5},{"name":"日本の2026年リセッション","pct":22.5}],"source":"Polymarket","title":"リセッション"},{"rows":[{"name":"利上げ25bp","pct":72},{"name":"据え置き","pct":26}],"source":"Kalshi","title":"2027年1月のFOMC"}]},"theme":"SQ当日の急落の傷の答え合わせと週明けの自律反発があるかどうかが中心。金曜の米国市場は半導体だけが戻し、先物も現物を上回ったが、「反発は買い戻しであって底打ちではない」という様子見が厚い。来週はマイクロン決算と日銀会合が焦点","updated_at":"2026-12-12 18:22"}
+{
+ "index": 50,
+ "index_zone": "中立",
+ "action_index": 15,
+ "action_zone": "極度の恐怖",
+ "anchor": "米市場引け後・日本寄り前",
+ "updated_at": "2026-12-13 07:00",
+ "breakdown_pct": {
+  "bearish": 16,
+  "bullish": 16,
+  "actual_buy": 3,
+  "cautious": 4,
+  "neutral": 64
+ },
+ "change": {
+  "index": -6,
+  "action_index": -3
+ },
+ "comment": "言葉は強欲から中立へ戻った。でも行動ベースは極度の恐怖が深まって、実際に買いに動く人は限られている",
+ "theme": "SQ当日の急落の傷の答え合わせが続く。金曜の米国市場は半導体だけが戻し、先物も現物を上回ったが、「反発は買い戻しであって底打ちではない」という様子見が厚い。来週はマイクロン決算と日銀会合が焦点",
+ "prediction_markets": {
+  "groups": [
+   {
+    "source": "Polymarket",
+    "title": "2027年1月のFOMC",
+    "rows": [
+     {
+      "name": "利上げ25bp",
+      "pct": 74.5
+     },
+     {
+      "name": "据え置き",
+      "pct": 23.5
+     },
+     {
+      "name": "利下げ25bp",
+      "pct": 0.75
+     }
+    ]
+   },
+   {
+    "source": "Polymarket",
+    "title": "日銀12月決定",
+    "rows": [
+     {
+      "name": "利上げ25bp",
+      "pct": 99.65
+     },
+     {
+      "name": "据え置き",
+      "pct": 0.3
+     }
+    ]
+   },
+   {
+    "source": "Polymarket",
+    "title": "リセッション",
+    "rows": [
+     {
+      "name": "米国のリセッション入り（2026年末まで）",
+      "pct": 1.25
+     },
+     {
+      "name": "日本の2026年リセッション",
+      "pct": 22.0
+     }
+    ]
+   },
+   {
+    "source": "Kalshi",
+    "title": "2027年1月のFOMC",
+    "rows": [
+     {
+      "name": "利上げ25bp",
+      "pct": 76
+     },
+     {
+      "name": "据え置き",
+      "pct": 25
+     }
+    ]
+   }
+  ]
+ },
+ "history": [
+  {
+   "label": "2026-12-13 朝",
+   "index": 50,
+   "action_index": 15,
+   "breakdown_pct": {
+    "bearish": 16,
+    "bullish": 16,
+    "actual_buy": 3,
+    "cautious": 4,
+    "neutral": 64
+   }
+  },
+  {
+   "action_index": 18,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 17,
+    "bullish": 22,
+    "cautious": 5,
+    "neutral": 56
+   },
+   "index": 56,
+   "label": "2026-12-12 夕方"
+  },
+  {
+   "action_index": 20,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 16,
+    "bullish": 18,
+    "cautious": 5,
+    "neutral": 61
+   },
+   "index": 53,
+   "label": "2026-12-12 朝"
+  },
+  {
+   "action_index": 14,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 19,
+    "bullish": 15,
+    "cautious": 5,
+    "neutral": 61
+   },
+   "index": 44,
+   "label": "2026-12-11 夕方"
+  },
+  {
+   "action_index": 16,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 18,
+    "bullish": 15,
+    "cautious": 5,
+    "neutral": 62
+   },
+   "index": 46,
+   "label": "2026-12-11 朝"
+  },
+  {
+   "action_index": 18,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 16,
+    "bullish": 18,
+    "cautious": 6,
+    "neutral": 60
+   },
+   "index": 53,
+   "label": "2026-12-10 夕方"
+  },
+  {
+   "action_index": 20,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 14,
+    "bullish": 18,
+    "cautious": 5,
+    "neutral": 63
+   },
+   "index": 57,
+   "label": "2026-12-10 朝"
+  },
+  {
+   "action_index": 21,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 16,
+    "bullish": 17,
+    "cautious": 7,
+    "neutral": 60
+   },
+   "index": 51,
+   "label": "2026-12-09 夕方"
+  },
+  {
+   "action_index": 19,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 15,
+    "bullish": 17,
+    "cautious": 5,
+    "neutral": 63
+   },
+   "index": 53,
+   "label": "2026-12-09 朝"
+  },
+  {
+   "action_index": 19,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 17,
+    "bullish": 18,
+    "cautious": 6,
+    "neutral": 59
+   },
+   "index": 52,
+   "label": "2026-12-08 夕方"
+  }
+ ]
+}

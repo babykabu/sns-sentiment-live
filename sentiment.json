@@ -1,20 +1,32 @@
 {
- "action_index": 14,
+ "action_index": 18,
  "action_zone": "極度の恐怖",
- "anchor": "日本市場引け後・米国市場寄り付き前",
+ "anchor": "米市場引け後・日本寄り前",
  "breakdown_pct": {
   "actual_buy": 3,
-  "bearish": 18,
-  "bullish": 18,
-  "cautious": 3,
-  "neutral": 61
+  "bearish": 15,
+  "bullish": 19,
+  "cautious": 6,
+  "neutral": 60
  },
  "change": {
-  "action_index": -3,
-  "index": 3
+  "action_index": 4,
+  "index": 5
  },
- "comment": "言葉は中立で強気と弱気がほぼ拮抗した。行動ベースは極度の恐怖が深まり、実際に買いに動く人は限られている",
+ "comment": "言葉は中立の上限まで戻した。行動ベースは極度の恐怖のまま、実際に買いに動く人は限られている",
  "history": [
+  {
+   "action_index": 18,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 15,
+    "bullish": 19,
+    "cautious": 6,
+    "neutral": 60
+   },
+   "index": 55,
+   "label": "2026-12-17 朝"
+  },
   {
    "action_index": 14,
    "breakdown_pct": {
@@ -122,21 +134,9 @@
    },
    "index": 53,
    "label": "2026-12-12 朝"
-  },
-  {
-   "action_index": 14,
-   "breakdown_pct": {
-    "actual_buy": 3,
-    "bearish": 19,
-    "bullish": 15,
-    "cautious": 5,
-    "neutral": 61
-   },
-   "index": 44,
-   "label": "2026-12-11 夕方"
   }
  ],
- "index": 50,
+ "index": 55,
  "index_zone": "中立",
  "prediction_markets": {
   "groups": [
@@ -144,11 +144,11 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 76.5
+      "pct": 78.5
      },
      {
       "name": "据え置き",
-      "pct": 21.5
+      "pct": 20.5
      },
      {
       "name": "利下げ25bp",
@@ -162,7 +162,7 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 99.75
+      "pct": 99.65
      },
      {
       "name": "据え置き",
@@ -180,7 +180,7 @@
      },
      {
       "name": "日本の2026年リセッション",
-      "pct": 22.5
+      "pct": 23.5
      }
     ],
     "source": "Polymarket",
@@ -190,11 +190,11 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 78
+      "pct": 79
      },
      {
       "name": "据え置き",
-      "pct": 21
+      "pct": 20
      }
     ],
     "source": "Kalshi",
@@ -202,7 +202,7 @@
    }
   ]
  },
- "theme": "日経平均は58,000円前後で推移し、前夜の米国市場の続落（ダウ5日続落）の受け止めと、日銀会合（12月17-18日）・今夜のマイクロン決算を前にした様子見が同居。キオクシアは信用買い残の重さが続く",
- "updated_at": "2026-12-16 18:22",
+ "theme": "前夜の米国市場は半導体主導で反発し、今朝の日経先物は58,850円前後まで戻した。一方で12月16日の東京市場は一時56,803円まで売られ値下がりが広く、日銀会合（12月17-18日）と今夜のマイクロン決算を前に様子見が厚い。キオクシアは信用買い残の重さが続く",
+ "updated_at": "2026-12-17 07:00",
  "zone": "中立"
 }

@@ -1,20 +1,32 @@
 {
- "action_index": 17,
+ "action_index": 14,
  "action_zone": "極度の恐怖",
- "anchor": "米市場引け後・日本寄り前",
+ "anchor": "日本市場引け後・米国市場寄り付き前",
  "breakdown_pct": {
-  "actual_buy": 4,
+  "actual_buy": 3,
   "bearish": 18,
-  "bullish": 16,
-  "cautious": 5,
+  "bullish": 18,
+  "cautious": 3,
   "neutral": 61
  },
  "change": {
-  "action_index": 1,
-  "index": -2
+  "action_index": -3,
+  "index": 3
  },
- "comment": "言葉は中立の範囲で小幅に沈んだ。行動ベースは極度の恐怖のまま、実際に買いに動く人は限られている",
+ "comment": "言葉は中立で強気と弱気がほぼ拮抗した。行動ベースは極度の恐怖が深まり、実際に買いに動く人は限られている",
  "history": [
+  {
+   "action_index": 14,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 18,
+    "bullish": 18,
+    "cautious": 3,
+    "neutral": 61
+   },
+   "index": 50,
+   "label": "2026-12-16 夕方"
+  },
   {
    "action_index": 17,
    "breakdown_pct": {
@@ -122,21 +134,9 @@
    },
    "index": 44,
    "label": "2026-12-11 夕方"
-  },
-  {
-   "action_index": 16,
-   "breakdown_pct": {
-    "actual_buy": 3,
-    "bearish": 18,
-    "bullish": 15,
-    "cautious": 5,
-    "neutral": 62
-   },
-   "index": 46,
-   "label": "2026-12-11 朝"
   }
  ],
- "index": 47,
+ "index": 50,
  "index_zone": "中立",
  "prediction_markets": {
   "groups": [
@@ -144,11 +144,11 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 78.5
+      "pct": 76.5
      },
      {
       "name": "据え置き",
-      "pct": 19.5
+      "pct": 21.5
      },
      {
       "name": "利下げ25bp",
@@ -162,7 +162,7 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 99.65
+      "pct": 99.75
      },
      {
       "name": "据え置き",
@@ -176,7 +176,7 @@
     "rows": [
      {
       "name": "米国のリセッション入り（2026年末まで）",
-      "pct": 1.2
+      "pct": 1.25
      },
      {
       "name": "日本の2026年リセッション",
@@ -190,11 +190,11 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 79
+      "pct": 78
      },
      {
       "name": "据え置き",
-      "pct": 19
+      "pct": 21
      }
     ],
     "source": "Kalshi",
@@ -202,7 +202,7 @@
    }
   ]
  },
- "theme": "米国市場は3指数そろって続落し年初来のプラスがほぼ消えた。エヌビディアの押し目買いと、日銀会合（12月17-18日）・マイクロン決算（12月17日）を前にした様子見が同居し、キオクシアの信用の重さが続く",
- "updated_at": "2026-12-16 07:00",
+ "theme": "日経平均は58,000円前後で推移し、前夜の米国市場の続落（ダウ5日続落）の受け止めと、日銀会合（12月17-18日）・今夜のマイクロン決算を前にした様子見が同居。キオクシアは信用買い残の重さが続く",
+ "updated_at": "2026-12-16 18:22",
  "zone": "中立"
 }

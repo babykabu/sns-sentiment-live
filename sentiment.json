@@ -1,1 +1,194 @@
-{"action_index": 20, "action_zone": "極度の恐怖", "anchor": "米市場引け後・日本寄り前", "breakdown_pct": {"actual_buy": 4, "bearish": 15, "bullish": 20, "cautious": 3, "neutral": 62}, "change": {"action_index": 6, "index": 6}, "comment": "言葉は強欲ゾーンまで戻した。行動ベースは少し戻したが極度の恐怖のまま、実際に買いに動く人は限られている", "history": [{"action_index": 20, "breakdown_pct": {"actual_buy": 4, "bearish": 15, "bullish": 20, "cautious": 3, "neutral": 62}, "index": 58, "label": "2026-12-19 朝"}, {"action_index": 14, "breakdown_pct": {"actual_buy": 3, "bearish": 15, "bullish": 17, "cautious": 5, "neutral": 63}, "index": 52, "label": "2026-12-18 夕方"}, {"action_index": 17, "breakdown_pct": {"actual_buy": 3, "bearish": 15, "bullish": 20, "cautious": 5, "neutral": 60}, "index": 57, "label": "2026-12-18 朝"}, {"action_index": 19, "breakdown_pct": {"actual_buy": 3, "bearish": 14, "bullish": 19, "cautious": 6, "neutral": 61}, "index": 58, "label": "2026-12-17 夕方"}, {"action_index": 18, "breakdown_pct": {"actual_buy": 3, "bearish": 15, "bullish": 19, "cautious": 6, "neutral": 60}, "index": 55, "label": "2026-12-17 朝"}, {"action_index": 14, "breakdown_pct": {"actual_buy": 3, "bearish": 18, "bullish": 18, "cautious": 3, "neutral": 61}, "index": 50, "label": "2026-12-16 夕方"}, {"action_index": 17, "breakdown_pct": {"actual_buy": 4, "bearish": 18, "bullish": 16, "cautious": 5, "neutral": 61}, "index": 47, "label": "2026-12-16 朝"}, {"action_index": 16, "breakdown_pct": {"actual_buy": 3, "bearish": 18, "bullish": 18, "cautious": 6, "neutral": 58}, "index": 49, "label": "2026-12-15 夕方"}, {"action_index": 16, "breakdown_pct": {"actual_buy": 4, "bearish": 19, "bullish": 16, "cautious": 5, "neutral": 60}, "index": 46, "label": "2026-12-15 朝"}, {"action_index": 17, "breakdown_pct": {"actual_buy": 3, "bearish": 15, "bullish": 17, "cautious": 5, "neutral": 63}, "index": 54, "label": "2026-12-14 朝"}], "index": 58, "index_zone": "強欲", "prediction_markets": {"groups": [{"rows": [{"name": "利上げ25bp", "pct": 82.5}, {"name": "据え置き", "pct": 15.5}, {"name": "利下げ25bp", "pct": 0.35}], "source": "Polymarket", "title": "2027年1月のFOMC"}, {"rows": [{"name": "米国のリセッション入り（2026年末まで）", "pct": 1.25}, {"name": "日本の2026年リセッション", "pct": 23.0}], "source": "Polymarket", "title": "リセッション"}, {"rows": [{"name": "利上げ25bp", "pct": 81}, {"name": "据え置き", "pct": 17}], "source": "Kalshi", "title": "2027年1月のFOMC"}]}, "theme": "日銀の利上げ（1.50%へ）通過後も日経平均は6万円台を維持し、先物は夜間に61,000円台を試した。一方でマイクロンは過去最高決算でも米国市場で売られ、キオクシアは逆行安と信用買い残の重さが続き、含み損の声も厚い", "updated_at": "2026-12-19 07:00", "zone": "強欲"}
+{
+ "action_index": 24,
+ "action_zone": "極度の恐怖",
+ "anchor": "日本市場引け後・米国市場寄り付き前",
+ "breakdown_pct": {
+  "actual_buy": 4,
+  "bearish": 13,
+  "bullish": 21,
+  "cautious": 4,
+  "neutral": 62
+ },
+ "change": {
+  "action_index": 4,
+  "index": 5
+ },
+ "comment": "言葉は強欲ゾーンの真ん中まで進んだ。行動ベースは少し戻したが極度の恐怖のまま、実際に買いに動く人は限られている",
+ "history": [
+  {
+   "action_index": 24,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 13,
+    "bullish": 21,
+    "cautious": 4,
+    "neutral": 62
+   },
+   "index": 63,
+   "label": "2026-12-19 夕方"
+  },
+  {
+   "action_index": 20,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 15,
+    "bullish": 20,
+    "cautious": 3,
+    "neutral": 62
+   },
+   "index": 58,
+   "label": "2026-12-19 朝"
+  },
+  {
+   "action_index": 14,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 15,
+    "bullish": 17,
+    "cautious": 5,
+    "neutral": 63
+   },
+   "index": 52,
+   "label": "2026-12-18 夕方"
+  },
+  {
+   "action_index": 17,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 15,
+    "bullish": 20,
+    "cautious": 5,
+    "neutral": 60
+   },
+   "index": 57,
+   "label": "2026-12-18 朝"
+  },
+  {
+   "action_index": 19,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 14,
+    "bullish": 19,
+    "cautious": 6,
+    "neutral": 61
+   },
+   "index": 58,
+   "label": "2026-12-17 夕方"
+  },
+  {
+   "action_index": 18,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 15,
+    "bullish": 19,
+    "cautious": 6,
+    "neutral": 60
+   },
+   "index": 55,
+   "label": "2026-12-17 朝"
+  },
+  {
+   "action_index": 14,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 18,
+    "bullish": 18,
+    "cautious": 3,
+    "neutral": 61
+   },
+   "index": 50,
+   "label": "2026-12-16 夕方"
+  },
+  {
+   "action_index": 17,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 18,
+    "bullish": 16,
+    "cautious": 5,
+    "neutral": 61
+   },
+   "index": 47,
+   "label": "2026-12-16 朝"
+  },
+  {
+   "action_index": 16,
+   "breakdown_pct": {
+    "actual_buy": 3,
+    "bearish": 18,
+    "bullish": 18,
+    "cautious": 6,
+    "neutral": 58
+   },
+   "index": 49,
+   "label": "2026-12-15 夕方"
+  },
+  {
+   "action_index": 16,
+   "breakdown_pct": {
+    "actual_buy": 4,
+    "bearish": 19,
+    "bullish": 16,
+    "cautious": 5,
+    "neutral": 60
+   },
+   "index": 46,
+   "label": "2026-12-15 朝"
+  }
+ ],
+ "index": 63,
+ "index_zone": "強欲",
+ "prediction_markets": {
+  "groups": [
+   {
+    "rows": [
+     {
+      "name": "利上げ25bp",
+      "pct": 82.5
+     },
+     {
+      "name": "据え置き",
+      "pct": 15.5
+     },
+     {
+      "name": "利下げ25bp",
+      "pct": 0.35
+     }
+    ],
+    "source": "Polymarket",
+    "title": "2027年1月のFOMC"
+   },
+   {
+    "rows": [
+     {
+      "name": "米国のリセッション入り（2026年末まで）",
+      "pct": 1.25
+     },
+     {
+      "name": "日本の2026年リセッション",
+      "pct": 17.5
+     }
+    ],
+    "source": "Polymarket",
+    "title": "リセッション"
+   },
+   {
+    "rows": [
+     {
+      "name": "利上げ25bp",
+      "pct": 82
+     },
+     {
+      "name": "据え置き",
+      "pct": 17
+     }
+    ],
+    "source": "Kalshi",
+    "title": "2027年1月のFOMC"
+   }
+  ]
+ },
+ "theme": "前夜の米国市場は3指数が3日続伸し、VIXは17台まで低下した。日本は日銀の利上げ通過後も先物が61,000円台を試し週明けへの期待が強い。一方でマイクロンは過去最高決算でも売られ、キオクシアは逆行安と信用買い残の重さ、週明けに始まる自社株買いへの期待と慎重論が割れた",
+ "updated_at": "2026-12-19 18:22",
+ "zone": "強欲"
+}

@@ -1,20 +1,32 @@
 {
- "action_index": 24,
+ "action_index": 20,
  "action_zone": "極度の恐怖",
  "anchor": "日本市場引け後・米国市場寄り付き前",
  "breakdown_pct": {
-  "actual_buy": 4,
   "bearish": 13,
-  "bullish": 21,
-  "cautious": 4,
-  "neutral": 62
+  "bullish": 18,
+  "actual_buy": 3,
+  "cautious": 5,
+  "neutral": 64
  },
  "change": {
-  "action_index": 4,
-  "index": 5
+  "index": -6,
+  "action_index": -4
  },
- "comment": "言葉は強欲ゾーンの真ん中まで進んだ。行動ベースは少し戻したが極度の恐怖のまま、実際に買いに動く人は限られている",
+ "comment": "言葉は強欲ゾーンにとどまったが、前回からは一歩後退した。行動ベースは極度の恐怖のままで、実際に買いに動く人は限られている",
  "history": [
+  {
+   "action_index": 20,
+   "breakdown_pct": {
+    "bearish": 13,
+    "bullish": 18,
+    "actual_buy": 3,
+    "cautious": 5,
+    "neutral": 64
+   },
+   "index": 57,
+   "label": "2026-12-20 夕方"
+  },
   {
    "action_index": 24,
    "breakdown_pct": {
@@ -122,43 +134,33 @@
    },
    "index": 49,
    "label": "2026-12-15 夕方"
-  },
-  {
-   "action_index": 16,
-   "breakdown_pct": {
-    "actual_buy": 4,
-    "bearish": 19,
-    "bullish": 16,
-    "cautious": 5,
-    "neutral": 60
-   },
-   "index": 46,
-   "label": "2026-12-15 朝"
   }
  ],
- "index": 63,
+ "index": 57,
  "index_zone": "強欲",
  "prediction_markets": {
   "groups": [
    {
+    "source": "Polymarket",
+    "title": "2027年1月のFOMC",
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 82.5
+      "pct": 84.5
      },
      {
       "name": "据え置き",
-      "pct": 15.5
+      "pct": 14.5
      },
      {
       "name": "利下げ25bp",
-      "pct": 0.35
+      "pct": 0.45
      }
-    ],
-    "source": "Polymarket",
-    "title": "2027年1月のFOMC"
+    ]
    },
    {
+    "source": "Polymarket",
+    "title": "リセッション",
     "rows": [
      {
       "name": "米国のリセッション入り（2026年末まで）",
@@ -168,27 +170,25 @@
       "name": "日本の2026年リセッション",
       "pct": 17.5
      }
-    ],
-    "source": "Polymarket",
-    "title": "リセッション"
+    ]
    },
    {
+    "source": "Kalshi",
+    "title": "2027年1月のFOMC",
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 82
+      "pct": 85
      },
      {
       "name": "据え置き",
       "pct": 17
      }
-    ],
-    "source": "Kalshi",
-    "title": "2027年1月のFOMC"
+    ]
    }
   ]
  },
- "theme": "前夜の米国市場は3指数が3日続伸し、VIXは17台まで低下した。日本は日銀の利上げ通過後も先物が61,000円台を試し週明けへの期待が強い。一方でマイクロンは過去最高決算でも売られ、キオクシアは逆行安と信用買い残の重さ、週明けに始まる自社株買いへの期待と慎重論が割れた",
- "updated_at": "2026-12-19 18:22",
+ "theme": "日曜で日本市場は休場。議論の本体は前夜の米国市場（3指数が3日続伸）で、上昇の中身はショートカバーが厚いという見方が同居した。マイクロンは過去最高決算でも売られたまま。キオクシアは月曜から始まる自社株買いへの期待と、米国上場とセットで額面どおり受け取らないという警戒が割れた。クリスマス週の薄商いと米PCE・GDP待ちで様子見が厚い",
+ "updated_at": "2026-12-20 18:22",
  "zone": "強欲"
 }

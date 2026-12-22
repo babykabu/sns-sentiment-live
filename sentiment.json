@@ -1,20 +1,32 @@
 {
- "action_index": 19,
+ "action_index": 17,
  "action_zone": "極度の恐怖",
- "anchor": "米市場引け後・日本寄り前",
+ "anchor": "日本市場引け後・米国市場寄り付き前",
  "breakdown_pct": {
-  "bearish": 16,
-  "bullish": 21,
-  "actual_buy": 4,
-  "cautious": 6,
-  "neutral": 57
+  "bearish": 15,
+  "bullish": 18,
+  "actual_buy": 3,
+  "cautious": 5,
+  "neutral": 62
  },
  "change": {
-  "index": 0,
-  "action_index": -1
+  "index": -3,
+  "action_index": -2
  },
- "comment": "言葉は強欲ゾーンを維持したが、行動ベースは極度の恐怖のまま。実際に買いに動く人は限られ、米指標待ちの様子見が厚い",
+ "comment": "言葉は中立まで戻った。行動ベースは極度の恐怖のまま、実際に買いに動く人は限られ、米指標待ちの様子見が厚い",
  "history": [
+  {
+   "action_index": 17,
+   "breakdown_pct": {
+    "bearish": 15,
+    "bullish": 18,
+    "actual_buy": 3,
+    "cautious": 5,
+    "neutral": 62
+   },
+   "index": 54,
+   "label": "2026-12-22 夕方"
+  },
   {
    "action_index": 19,
    "breakdown_pct": {
@@ -122,22 +134,10 @@
    },
    "index": 50,
    "label": "2026-12-16 夕方"
-  },
-  {
-   "action_index": 17,
-   "breakdown_pct": {
-    "actual_buy": 4,
-    "bearish": 18,
-    "bullish": 16,
-    "cautious": 5,
-    "neutral": 61
-   },
-   "index": 47,
-   "label": "2026-12-16 朝"
   }
  ],
- "index": 57,
- "index_zone": "強欲",
+ "index": 54,
+ "index_zone": "中立",
  "prediction_markets": {
   "groups": [
    {
@@ -164,11 +164,11 @@
     "rows": [
      {
       "name": "米国のリセッション入り（2026年末まで）",
-      "pct": 1.15
+      "pct": 1.25
      },
      {
       "name": "日本の2026年リセッション",
-      "pct": 17.5
+      "pct": 16.5
      }
     ]
    },
@@ -178,7 +178,7 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 85
+      "pct": 84
      },
      {
       "name": "据え置き",
@@ -188,7 +188,7 @@
    }
   ]
  },
- "theme": "日経平均は3日続伸で61,438円と、利上げ通過後も崩れなかった。ただキオクシアは自社株買い初日に逆行安で、信用の重さへの警戒が続く。米国は4日続伸でも中身は大型株頼みで半導体は逆行安。金利5%と米指標待ちで様子見が厚い",
- "updated_at": "2026-12-22 07:00",
- "zone": "強欲"
+ "theme": "日経平均は425円安の61,013円と4日ぶりに反落したが、下げは半導体に集中しTOPIXは続伸。米国の対中半導体輸出規制と、キオクシアの自社株買い2日目の続落・信用買い残の重さが警戒の中心。米国は4日続伸でも半導体は逆行安で、米10年債5%台と12月23日の米PCE・GDP待ちで様子見が厚い",
+ "updated_at": "2026-12-22 18:22",
+ "zone": "中立"
 }

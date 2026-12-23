@@ -1,24 +1,24 @@
 {
- "index": 60,
+ "index": 66,
  "index_zone": "強欲",
- "action_index": 10,
+ "action_index": 18,
  "action_zone": "極度の恐怖",
- "anchor": "日本市場引け後・米国市場寄り付き前",
+ "anchor": "米市場引け後・日本寄り前",
  "breakdown_pct": {
-  "bearish": 13,
-  "bullish": 20,
-  "actual_buy": 1,
-  "cautious": 4,
-  "neutral": 63
+  "bearish": 14,
+  "bullish": 26,
+  "actual_buy": 3,
+  "cautious": 6,
+  "neutral": 54
  },
  "change": {
-  "index": 4,
-  "action_index": -10
+  "index": 6,
+  "action_index": 8
  },
- "comment": "言葉は強欲ゾーンまで進んだ。行動ベースは極度の恐怖が深まり、実際に買いに動く人は限られ、今夜の米PCE・GDP待ちの様子見が厚い",
- "theme": "日経平均は60,196.63円（-816.97円）と反落し、下げはアドバンテストと東京エレクトロンなど半導体に集中。キオクシアは一時9,529円まで買われ終値9,190円（+0.44%）の逆行高だったが、信用買い残は5,400万株超と重い。米10年債5.0%台と今夜22:30の米PCE・GDP待ちで様子見が厚い",
- "updated_at": "2026-12-23 18:22",
- "label": "2026-12-23 夕方",
+ "comment": "言葉は強欲ゾーンを深めた。行動ベースは少し戻したが極度の恐怖のまま、実際に買いに動く人は限られ、米指標通過後も様子見が厚い",
+ "theme": "12月23日の米国市場は3指数が反発し、半導体も戻した（SOX約+1.75%、エヌビディア約+4.4%）。米GDPは+4.3%と強く、コアPCEは前年比+3.4%と約3年ぶり高水準で、米10年債は5.0%台のまま。日本は日経平均60,196円（-817円）と半導体集中の反落で、キオクシアは逆行高だが信用買い残5,400万株超の重さが残る。クリスマス週の薄商いと短縮取引を前に様子見が厚い",
+ "updated_at": "2026-12-24 07:00",
+ "label": "2026-12-24 朝",
  "prediction_markets": {
   "groups": [
    {
@@ -27,11 +27,11 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 84.5
+      "pct": 87.5
      },
      {
       "name": "据え置き",
-      "pct": 14.5
+      "pct": 11.5
      },
      {
       "name": "利下げ25bp",
@@ -52,24 +52,22 @@
       "pct": 16.5
      }
     ]
-   },
-   {
-    "source": "Kalshi",
-    "title": "2027年1月のFOMC",
-    "rows": [
-     {
-      "name": "利上げ25bp",
-      "pct": 84
-     },
-     {
-      "name": "据え置き",
-      "pct": 15
-     }
-    ]
    }
   ]
  },
  "history": [
+  {
+   "index": 66,
+   "action_index": 18,
+   "breakdown_pct": {
+    "bearish": 14,
+    "bullish": 26,
+    "actual_buy": 3,
+    "cautious": 6,
+    "neutral": 54
+   },
+   "label": "2026-12-24 朝"
+  },
   {
    "index": 60,
    "action_index": 10,
@@ -189,18 +187,6 @@
    },
    "index": 58,
    "label": "2026-12-17 夕方"
-  },
-  {
-   "action_index": 18,
-   "breakdown_pct": {
-    "actual_buy": 3,
-    "bearish": 15,
-    "bullish": 19,
-    "cautious": 6,
-    "neutral": 60
-   },
-   "index": 55,
-   "label": "2026-12-17 朝"
   }
  ]
 }

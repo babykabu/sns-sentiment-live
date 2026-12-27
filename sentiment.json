@@ -1,24 +1,24 @@
 {
- "index": 66,
+ "index": 68,
  "index_zone": "強欲",
- "action_index": 14,
+ "action_index": 16,
  "action_zone": "極度の恐怖",
- "anchor": "日本市場引け後・米国市場寄り付き前",
+ "anchor": "米市場引け後・日本寄り前",
  "breakdown_pct": {
   "bearish": 10,
-  "bullish": 19,
+  "bullish": 22,
   "actual_buy": 2,
   "cautious": 1,
-  "neutral": 70
+  "neutral": 67
  },
  "change": {
   "index": 2,
-  "action_index": -2
+  "action_index": 2
  },
  "comment": "言葉は強欲ゾーンを少し深めた。行動ベースは極度の恐怖のまま、実際に買いに動く人は限られ、年末の損出しと様子見が厚い",
- "theme": "日本は12月27日が日曜で休場。議論の本体は12月25日の日経平均60,245円（-370円）と今年最低の薄商い。キオクシアは8,847円で、信用買い残は5,826万株と上場来最多の重さが続く。米国は次の取引（12月28日）でのサンタラリー継続が焦点で、半導体の対中輸出規制への警戒、米10年債5.0%台が重し。12月28日の権利付き最終日と年末の損出しを前にした様子見が中心",
- "updated_at": "2026-12-27 18:22",
- "label": "2026-12-27 夕方",
+ "theme": "週末をはさみ、議論の中心は半導体・AIと指数の先行き。キオクシアは買いと売りが真っ二つに割れ、信用買い残の重さへの警戒が続く。米国は休場明けの取引でサンタラリーが続くか、1月の利上げ織り込みの高さと米金利が重し。日本は権利付き最終日と年末の損出しを前に様子見が厚い",
+ "updated_at": "2026-12-28 07:00",
+ "label": "2026-12-28 朝",
  "prediction_markets": {
   "groups": [
    {
@@ -27,29 +27,15 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 89.5
+      "pct": 91.5
      },
      {
       "name": "据え置き",
-      "pct": 9.5
+      "pct": 7.5
      },
      {
       "name": "利下げ25bp",
       "pct": 0.35
-     }
-    ]
-   },
-   {
-    "source": "Kalshi",
-    "title": "2027年1月のFOMC",
-    "rows": [
-     {
-      "name": "利上げ25bp",
-      "pct": 88
-     },
-     {
-      "name": "据え置き",
-      "pct": 11
      }
     ]
    },
@@ -59,17 +45,29 @@
     "rows": [
      {
       "name": "米国のリセッション入り（2026年末まで）",
-      "pct": 0.6
+      "pct": 0.8
      },
      {
       "name": "日本の2026年リセッション",
-      "pct": 17.5
+      "pct": 16.5
      }
     ]
    }
   ]
  },
  "history": [
+  {
+   "index": 68,
+   "action_index": 16,
+   "breakdown_pct": {
+    "bearish": 10,
+    "bullish": 22,
+    "actual_buy": 2,
+    "cautious": 1,
+    "neutral": 67
+   },
+   "label": "2026-12-28 朝"
+  },
   {
    "index": 66,
    "action_index": 14,
@@ -201,18 +199,6 @@
    },
    "index": 54,
    "label": "2026-12-22 夕方"
-  },
-  {
-   "action_index": 19,
-   "breakdown_pct": {
-    "bearish": 16,
-    "bullish": 21,
-    "actual_buy": 4,
-    "cautious": 6,
-    "neutral": 57
-   },
-   "index": 57,
-   "label": "2026-12-22 朝"
   }
  ]
 }

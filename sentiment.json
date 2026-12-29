@@ -1,24 +1,24 @@
 {
- "index": 68,
+ "index": 66,
  "index_zone": "強欲",
- "action_index": 21,
+ "action_index": 17,
  "action_zone": "極度の恐怖",
- "anchor": "米市場引け後・日本寄り前",
+ "anchor": "日本市場引け後・米国市場寄り付き前",
  "breakdown_pct": {
   "bearish": 13,
-  "bullish": 28,
+  "bullish": 25,
   "actual_buy": 3,
-  "cautious": 5,
-  "neutral": 54
+  "cautious": 9,
+  "neutral": 53
  },
  "change": {
-  "index": 9,
-  "action_index": 13
+  "index": -2,
+  "action_index": -4
  },
- "comment": "言葉は強欲ゾーンまで戻した。行動ベースも戻したが極度の恐怖のままで、実際に買いに動く人はまだ限られ、含み損と様子見が厚い",
- "theme": "日経平均は続落して6万円を割り売りは半導体に集中したが、メモリ・半導体の割安論と機関の2027年強気相場予測、エヌビディアの買い戻しが強気の中心になった。キオクシアの高値掴みの含み損と年末の損出し、1月の利上げ織り込みの高さが重し",
- "updated_at": "2026-12-29 07:00",
- "label": "2026-12-29 朝",
+ "comment": "言葉は強欲ゾーンを維持したが一歩後退した。行動ベースは極度の恐怖のままで、実際に買いに動く人はまだ限られ、含み損と様子見が厚い",
+ "theme": "日経平均は3日ぶりに反発して6万円台を回復し、AI・半導体の買いと買い戻しが中心になった。一方でキオクシアは移動平均の下で転換は未確認で、高値掴みの含み損と2027年の買いを急がない様子見が重し",
+ "updated_at": "2026-12-29 18:22",
+ "label": "2026-12-29 夕方",
  "prediction_markets": {
   "groups": [
    {
@@ -27,15 +27,29 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 88.5
+      "pct": 86.5
      },
      {
       "name": "据え置き",
-      "pct": 10.5
+      "pct": 12.5
      },
      {
       "name": "利下げ25bp",
       "pct": 0.35
+     }
+    ]
+   },
+   {
+    "source": "Kalshi",
+    "title": "2027年1月のFOMC",
+    "rows": [
+     {
+      "name": "利上げ25bp",
+      "pct": 88
+     },
+     {
+      "name": "据え置き",
+      "pct": 11
      }
     ]
    },
@@ -49,13 +63,25 @@
      },
      {
       "name": "日本の2026年リセッション",
-      "pct": 16.5
+      "pct": 13.0
      }
     ]
    }
   ]
  },
  "history": [
+  {
+   "index": 66,
+   "action_index": 17,
+   "breakdown_pct": {
+    "bearish": 13,
+    "bullish": 25,
+    "actual_buy": 3,
+    "cautious": 9,
+    "neutral": 53
+   },
+   "label": "2026-12-29 夕方"
+  },
   {
    "index": 68,
    "action_index": 21,
@@ -187,18 +213,6 @@
     "neutral": 54
    },
    "label": "2026-12-24 朝"
-  },
-  {
-   "index": 60,
-   "action_index": 10,
-   "breakdown_pct": {
-    "bearish": 13,
-    "bullish": 20,
-    "actual_buy": 1,
-    "cautious": 4,
-    "neutral": 63
-   },
-   "label": "2026-12-23 夕方"
   }
  ]
 }

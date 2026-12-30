@@ -1,24 +1,24 @@
 {
- "index": 57,
+ "index": 66,
  "index_zone": "強欲",
- "action_index": 11,
+ "action_index": 16,
  "action_zone": "極度の恐怖",
- "anchor": "米市場引け後・日本寄り前",
+ "anchor": "日本市場引け後・米国市場寄り付き前",
  "breakdown_pct": {
-  "bearish": 15,
+  "bearish": 10,
   "bullish": 20,
   "actual_buy": 2,
-  "cautious": 6,
-  "neutral": 59
+  "cautious": 4,
+  "neutral": 66
  },
  "change": {
-  "index": -9,
-  "action_index": -6
+  "index": 9,
+  "action_index": 5
  },
- "comment": "言葉は強欲ゾーンを維持したが大きく後退した。行動ベースは極度の恐怖が深まり、実際に買いに動く人はまだ限られ、含み損と様子見が厚い",
- "theme": "日経平均は6万円台を回復したが、米国は2日続落して半導体が軟調だった。キオクシアは移動平均の下で転換は未確認で、高値掴みの含み損と大納会・薄商いを前にした様子見が重し",
- "updated_at": "2026-12-30 07:00",
- "label": "2026-12-30 朝",
+ "comment": "言葉は強欲ゾーンを深めたが、行動ベースは極度の恐怖のまま。実際に買いに動く人は限られ、大納会を終えて様子見が厚い",
+ "theme": "日経平均は終値61,060円で年末終値として初の6万円台を維持し、キオクシアは朝の安値から反発した。一方で米国半導体の軟調と米金利5%台への警戒が重し",
+ "updated_at": "2026-12-30 18:22",
+ "label": "2026-12-30 夕方",
  "prediction_markets": {
   "groups": [
    {
@@ -31,11 +31,11 @@
      },
      {
       "name": "据え置き",
-      "pct": 11.5
+      "pct": 12.5
      },
      {
       "name": "利下げ25bp",
-      "pct": 0.35
+      "pct": 0.25
      }
     ]
    },
@@ -63,13 +63,25 @@
      },
      {
       "name": "日本の2026年リセッション",
-      "pct": 15.5
+      "pct": 16.0
      }
     ]
    }
   ]
  },
  "history": [
+  {
+   "index": 66,
+   "action_index": 16,
+   "breakdown_pct": {
+    "bearish": 10,
+    "bullish": 20,
+    "actual_buy": 2,
+    "cautious": 4,
+    "neutral": 66
+   },
+   "label": "2026-12-30 夕方"
+  },
   {
    "index": 57,
    "action_index": 11,
@@ -177,18 +189,6 @@
     "neutral": 65
    },
    "label": "2026-12-26 朝"
-  },
-  {
-   "index": 63,
-   "action_index": 18,
-   "breakdown_pct": {
-    "bearish": 15,
-    "bullish": 26,
-    "actual_buy": 3,
-    "cautious": 8,
-    "neutral": 50
-   },
-   "label": "2026-12-25 夕方"
   }
  ]
 }

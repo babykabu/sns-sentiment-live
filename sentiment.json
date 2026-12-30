@@ -1,24 +1,24 @@
 {
- "index": 66,
+ "index": 57,
  "index_zone": "強欲",
- "action_index": 16,
+ "action_index": 12,
  "action_zone": "極度の恐怖",
- "anchor": "日本市場引け後・米国市場寄り付き前",
+ "anchor": "米市場引け後・日本寄り前",
  "breakdown_pct": {
-  "bearish": 10,
-  "bullish": 20,
+  "bearish": 16,
+  "bullish": 21,
   "actual_buy": 2,
-  "cautious": 4,
-  "neutral": 66
+  "cautious": 7,
+  "neutral": 57
  },
  "change": {
-  "index": 9,
-  "action_index": 5
+  "index": -9,
+  "action_index": -4
  },
- "comment": "言葉は強欲ゾーンを深めたが、行動ベースは極度の恐怖のまま。実際に買いに動く人は限られ、大納会を終えて様子見が厚い",
- "theme": "日経平均は終値61,060円で年末終値として初の6万円台を維持し、キオクシアは朝の安値から反発した。一方で米国半導体の軟調と米金利5%台への警戒が重し",
- "updated_at": "2026-12-30 18:22",
- "label": "2026-12-30 夕方",
+ "comment": "言葉は強欲ゾーンの下限近くまで後退したが、行動ベースは極度の恐怖が深まった。実際に買いに動く人は限られ、年明けを前に様子見が厚い",
+ "theme": "米国は3日続落しダウは5万ドルを割り込んだ。FOMC議事要旨はタカ派だったが織り込み済み。一方で日経平均は大納会で年末終値の過去最高を維持し、キオクシアは朝安から反発した",
+ "updated_at": "2026-12-31 07:00",
+ "label": "2026-12-31 朝",
  "prediction_markets": {
   "groups": [
    {
@@ -31,25 +31,7 @@
      },
      {
       "name": "据え置き",
-      "pct": 12.5
-     },
-     {
-      "name": "利下げ25bp",
-      "pct": 0.25
-     }
-    ]
-   },
-   {
-    "source": "Kalshi",
-    "title": "2027年1月のFOMC",
-    "rows": [
-     {
-      "name": "利上げ25bp",
-      "pct": 87
-     },
-     {
-      "name": "据え置き",
-      "pct": 14
+      "pct": 11.5
      }
     ]
    },
@@ -59,7 +41,7 @@
     "rows": [
      {
       "name": "米国のリセッション入り（2026年末まで）",
-      "pct": 0.95
+      "pct": 0.8
      },
      {
       "name": "日本の2026年リセッション",
@@ -70,6 +52,18 @@
   ]
  },
  "history": [
+  {
+   "index": 57,
+   "action_index": 12,
+   "breakdown_pct": {
+    "bearish": 16,
+    "bullish": 21,
+    "actual_buy": 2,
+    "cautious": 7,
+    "neutral": 57
+   },
+   "label": "2026-12-31 朝"
+  },
   {
    "index": 66,
    "action_index": 16,
@@ -177,18 +171,6 @@
     "neutral": 64
    },
    "label": "2026-12-26 夕方"
-  },
-  {
-   "index": 61,
-   "action_index": 21,
-   "breakdown_pct": {
-    "bearish": 12,
-    "bullish": 18,
-    "actual_buy": 3,
-    "cautious": 5,
-    "neutral": 65
-   },
-   "label": "2026-12-26 朝"
   }
  ]
 }

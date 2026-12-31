@@ -1,24 +1,24 @@
 {
- "index": 57,
+ "index": 59,
  "index_zone": "強欲",
- "action_index": 12,
+ "action_index": 11,
  "action_zone": "極度の恐怖",
- "anchor": "米市場引け後・日本寄り前",
+ "anchor": "日本市場引け後・米国市場寄り付き前",
  "breakdown_pct": {
-  "bearish": 16,
-  "bullish": 21,
+  "bearish": 18,
+  "bullish": 26,
   "actual_buy": 2,
-  "cautious": 7,
-  "neutral": 57
+  "cautious": 6,
+  "neutral": 50
  },
  "change": {
-  "index": -9,
-  "action_index": -4
+  "index": 2,
+  "action_index": -1
  },
- "comment": "言葉は強欲ゾーンの下限近くまで後退したが、行動ベースは極度の恐怖が深まった。実際に買いに動く人は限られ、年明けを前に様子見が厚い",
- "theme": "米国は3日続落しダウは5万ドルを割り込んだ。FOMC議事要旨はタカ派だったが織り込み済み。一方で日経平均は大納会で年末終値の過去最高を維持し、キオクシアは朝安から反発した",
- "updated_at": "2026-12-31 07:00",
- "label": "2026-12-31 朝",
+ "comment": "言葉は強欲ゾーンを維持したが、行動ベースは極度の恐怖のまま。実際に買いに動く人は限られ、年越しの様子見が厚い",
+ "theme": "日本市場は休場で、議論の本体は大納会の日経平均の年末終値の過去最高とキオクシアの反発。一方で米国は3日続落し、FOMC議事要旨のタカ派確認が年明けまで触らない理由になった",
+ "updated_at": "2026-12-31 18:22",
+ "label": "2026-12-31 夕方",
  "prediction_markets": {
   "groups": [
    {
@@ -27,11 +27,25 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 87.5
+      "pct": 88.5
      },
      {
       "name": "据え置き",
       "pct": 11.5
+     }
+    ]
+   },
+   {
+    "source": "Kalshi",
+    "title": "2027年1月のFOMC",
+    "rows": [
+     {
+      "name": "利上げ25bp",
+      "pct": 88
+     },
+     {
+      "name": "据え置き",
+      "pct": 12
      }
     ]
    },
@@ -41,7 +55,7 @@
     "rows": [
      {
       "name": "米国のリセッション入り（2026年末まで）",
-      "pct": 0.8
+      "pct": 0.85
      },
      {
       "name": "日本の2026年リセッション",
@@ -52,6 +66,18 @@
   ]
  },
  "history": [
+  {
+   "index": 59,
+   "action_index": 11,
+   "breakdown_pct": {
+    "bearish": 18,
+    "bullish": 26,
+    "actual_buy": 2,
+    "cautious": 6,
+    "neutral": 50
+   },
+   "label": "2026-12-31 夕方"
+  },
   {
    "index": 57,
    "action_index": 12,
@@ -159,18 +185,6 @@
     "neutral": 63
    },
    "label": "2026-12-27 朝"
-  },
-  {
-   "index": 61,
-   "action_index": 19,
-   "breakdown_pct": {
-    "bearish": 12,
-    "bullish": 18,
-    "actual_buy": 3,
-    "cautious": 6,
-    "neutral": 64
-   },
-   "label": "2026-12-26 夕方"
   }
  ]
 }

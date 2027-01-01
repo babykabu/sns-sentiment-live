@@ -1,24 +1,24 @@
 {
- "index": 61,
+ "index": 62,
  "index_zone": "強欲",
- "action_index": 18,
+ "action_index": 17,
  "action_zone": "極度の恐怖",
- "anchor": "米市場引け後・日本寄り前",
+ "anchor": "日本市場引け後・米国市場寄り付き前",
  "breakdown_pct": {
-  "bearish": 18,
-  "bullish": 29,
+  "bearish": 19,
+  "bullish": 31,
   "actual_buy": 4,
-  "cautious": 5,
-  "neutral": 48
+  "cautious": 6,
+  "neutral": 44
  },
  "change": {
-  "index": 2,
-  "action_index": 7
+  "index": 1,
+  "action_index": -1
  },
- "comment": "言葉は強欲ゾーンを維持し、実際に買った声は少し戻したが、行動ベースは極度の恐怖のまま。年越しの様子見が厚い",
- "theme": "日本市場は休場で、議論の本体は大納会の日経平均の年末終値の過去最高の振り返りと、続落する米国市場と米金利の高さ。ウォッチリスト側は2027年のAI需要への強気が目立つ",
- "updated_at": "2027-01-01 07:00",
- "label": "2027-01-01 朝",
+ "comment": "言葉は強欲ゾーンを維持したが、実際に買った声は細く、行動ベースは極度の恐怖のまま。元日の休場で様子見が厚い",
+ "theme": "日本市場も米国市場も元日で休場。議論の本体は大納会の日経平均の年末終値の過去最高の振り返りと、前日の米国市場の続落（ダウ5万ドル割れ）と米金利の高さ、2027年のAI需要への強気",
+ "updated_at": "2027-01-01 18:22",
+ "label": "2027-01-01 夕方",
  "prediction_markets": {
   "groups": [
    {
@@ -27,11 +27,11 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 90.5
+      "pct": 91.5
      },
      {
       "name": "据え置き",
-      "pct": 8.5
+      "pct": 7.5
      }
     ]
    },
@@ -41,11 +41,11 @@
     "rows": [
      {
       "name": "利上げ25bp",
-      "pct": 89
+      "pct": 91
      },
      {
       "name": "据え置き",
-      "pct": 10
+      "pct": 9
      }
     ]
    },
@@ -59,13 +59,25 @@
      },
      {
       "name": "日本の2026年リセッション",
-      "pct": 15.0
+      "pct": 15.5
      }
     ]
    }
   ]
  },
  "history": [
+  {
+   "index": 62,
+   "action_index": 17,
+   "breakdown_pct": {
+    "bearish": 19,
+    "bullish": 31,
+    "actual_buy": 4,
+    "cautious": 6,
+    "neutral": 44
+   },
+   "label": "2027-01-01 夕方"
+  },
   {
    "index": 61,
    "action_index": 18,
@@ -173,18 +185,6 @@
     "neutral": 67
    },
    "label": "2026-12-28 朝"
-  },
-  {
-   "index": 66,
-   "action_index": 14,
-   "breakdown_pct": {
-    "bearish": 10,
-    "bullish": 19,
-    "actual_buy": 2,
-    "cautious": 1,
-    "neutral": 70
-   },
-   "label": "2026-12-27 夕方"
   }
  ]
 }
